@@ -1,1 +1,12 @@
-
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.newtab",
+      "sha256_cert_fingerprints": [
+        "A7:65:44:06:C3:AE:CB:11:64:A4:97:5F:D1:4C:9A:FF:03:10:5D:82:0F:93:7C:E2:5D:31:76:4C:FF:2D:FE:25"
+      ]
+    }
+  }
+]
